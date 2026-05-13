@@ -3,9 +3,6 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Data files (keep repo small; add your own dataset separately)
-Data/*.csv
-
 # Hugging Face / Transformers local caches (if you choose to store them here)
 .hf/
 models--*/
